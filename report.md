@@ -721,3 +721,7 @@ Address:	10.96.0.10:53
 Name:	calc-audit.k8s-homework-5.svc.cluster.local
 Address: 10.111.55.77
 ```
+
+## Игра в защищённом namespace
+
+![2048](game-secure.jpg)
